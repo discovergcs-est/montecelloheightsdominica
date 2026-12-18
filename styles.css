@@ -872,9 +872,8 @@ section {
     line-height: 1.2;
 }
 
-
 /* =====================================================
-   FOOTER
+   SHARED FOOTER — ALL PAGES
 ===================================================== */
 
 .main-footer {
@@ -954,6 +953,50 @@ section {
     font-size: 12px;
 }
 
+/* TABLET */
+@media (max-width: 1024px) {
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .main-footer {
+        padding: 55px 30px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-column p {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-column p i {
+        flex-shrink: 0;
+        width: 16px;
+        margin-top: 4px;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+    .main-footer {
+        padding: 50px 25px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
 
 /* =====================================================
    FADE EFFECT
@@ -1925,6 +1968,9 @@ section {
     }
 }
 
+ugh just edit the whole code please
+
+i want the navigation to be similar to the gallery 
 /* =========================
    GENERAL
 ========================= */
@@ -2596,34 +2642,4 @@ section {
     }
 }
 
- /* ===
-       Scroll to Top Button
-   === */
-
-    .up {
-      position: fixed;
-      bottom: 10px;
-      right: 20px;
-      width: 35px;
-      height: 35px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #5F8065, #23483A);      color: white;
-      box-shadow: 0 10px 25px rgba(198, 90, 30, 0.35);
-      font-size: 16px;
-      cursor: pointer;
-      z-index: 9999; 
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.3s ease;
-    }
-
-    .up.show-up-btn {
-      opacity: 1;
-      pointer-events: auto;
-    }
-
  
-
