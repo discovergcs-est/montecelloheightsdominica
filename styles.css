@@ -1030,11 +1030,6 @@ section {
     line-height: 1.2;
 }
 
-.down-arrow {
-    margin-top: 15px;
-    color: var(--terracotta);
-    font-size: 13px;
-}
 
 .contact-section {
     display: grid;
