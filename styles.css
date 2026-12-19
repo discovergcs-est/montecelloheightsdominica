@@ -561,20 +561,35 @@ section {
 }
 
 .section-heading {
-    max-width: 600px;
-    margin-bottom: 50px;
+    max-width: 680px;
+    margin: 0 auto 40px;
+}
+
+.section-heading .small-title {
+    color: var(--sand);
 }
 
 .section-heading h2 {
-    margin-bottom: 15px;
+    margin-bottom: 0;
     color: var(--white);
-    font-size: 2.5rem;
+    font-size: 2.2rem;
     font-weight: 500;
     line-height: 1.2;
 }
 
+/* short terracotta line under the heading */
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 2px;
+    margin: 20px 0;
+    background: var(--terracotta);
+}
+
 .section-heading > p:not(.small-title) {
-    color: var(--soft-cream);
+    max-width: 650px;
+    color: #C7CEC9;
     font-size: 14px;
     line-height: 1.8;
 }
@@ -582,6 +597,7 @@ section {
 .stay-feature {
     display: grid;
     grid-template-columns: 60% 40%;
+    margin-bottom: 40px;
 }
 
 .stay-image img {
@@ -624,37 +640,39 @@ section {
 .stay-features {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    border-bottom: 1px solid var(--sand);
+    border-top: 1px solid rgba(232, 216, 195, 0.35);
 }
 
 .feature {
     min-width: 0;
-    padding: 55px 35px;
-    border-right: 1px solid var(--sand);
+    padding: 32px 32px 10px 0;
 }
 
-.feature:last-child {
-    border-right: none;
+.feature + .feature {
+    padding-left: 32px;
+    border-left: 1px solid rgba(232, 216, 195, 0.15);
 }
 
 .feature-number {
-    margin-bottom: 15px;
+    display: block;
+    margin-bottom: 12px;
     color: var(--terracotta);
-    font-size: 13px;
-    letter-spacing: 1px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    line-height: 1;
 }
 
 .feature h3 {
-    margin-bottom: 12px;
-    color: var(--tropical-green);
-    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--white);
+    font-size: 17px;
     font-weight: 500;
-    line-height: 1.4;
+    line-height: 1.6;
 }
 
 .feature p {
-    color: var(--gray);
-    font-size: 13px;
+    color: #C7CEC9;
+    font-size: 14px;
     line-height: 1.8;
 }
 
